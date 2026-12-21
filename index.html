@@ -1,169 +1,648 @@
 <!DOCTYPE html>
-<html lang="sr">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  
-  <title>Diksi Agro Fruit | Sveže voće i veleprodaja voća — Smederevo</title>
-  <meta name="description" content="Sveže voće direktno sa plantaža u Vrbovcu kod Smedereva. Diksi Agro Fruit — proizvodnja, prodaja i veleprodaja jabuka (Ajdared, Zlatni delišes, Gala), krušaka i dunja. Pozovite 064 142 0115.">
-  <meta name="keywords" content="sveže voće, voće Smederevo, veleprodaja voća Smederevo, prodaja jabuka Smederevo, jabuke Vrbovac, kruške, dunje, otkup voća Smederevo, Diksi Agro Fruit">
-  <meta name="robots" content="index, follow">
-  <link rel="canonical" href="https://diksiagrofruit.rs">
-
-  <meta property="og:type" content="website">
-  <meta property="og:locale" content="sr_RS">
-  <meta property="og:title" content="Diksi Agro Fruit | Sveže voće i veleprodaja — Smederevo">
-  <meta property="og:description" content="Proizvodnja, prodaja i veleprodaja svežih jabuka, krušaka i dunja iz Vrbovca kod Smedereva.">
-  <meta property="og:url" content="https://diksiagrofruit.rs">
-  <meta property="og:image" content="https://diksiagrofruit.rs">
-
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "WholesaleStore",
-    "name": "Diksi Agro Fruit",
-    "description": "Proizvodnja, prodaja i veleprodaja svežeg voća — jabuke, kruške i dunje iz Vrbovca kod Smedereva.",
-    "url": "https://diksiagrofruit.rs",
-    "telephone": "+381641420115",
-    "email": "Diksiagrofruit@gmail.com",
-    "image": "https://diksiagrofruit.rs",
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "Vrbovac",
-      "addressLocality": "Smederevo",
-      "addressRegion": "Podunavski okrug",
-      "postalCode": "11323",
-      "addressCountry": "RS"
-    },
-    "areaServed": [
-      {
-        "@type": "City",
-        "name": "Smederevo"
-      },
-      {
-        "@type": "Country",
-        "name": "Srbija"
+<html lang="sr-Latn">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Diksi Agro Fruit | Prodaja i veleprodaja voća — Smederevo</title>
+    <meta
+      name="description"
+      content="Sveže voće sa plantaža u Vrbovcu kod Smedereva. Diksi Agro Fruit — proizvodnja, prodaja i veleprodaja jabuka, krušaka i dunja. Pozovite 064 142 0115."
+    />
+    <meta name="theme-color" content="#9f2129" />
+    <link
+      rel="canonical"
+      href="https://qsnnikola.github.io/diksiagrofruit.github.io/"
+    />
+    <meta
+      property="og:title"
+      content="Diksi Agro Fruit — sa naših plantaža do vas"
+    />
+    <meta
+      property="og:description"
+      content="Prodaja i veleprodaja voća. Vrbovac, Smederevo. 064 142 0115"
+    />
+    <meta name="keywords" content="sveže voće, voće Smederevo, veleprodaja voća Smederevo, jabuke Vrbovac, kruške, dunje">
+    <meta
+      property="og:image"
+      content="https://qsnnikola.github.io/diksiagrofruit.github.io/assets/jabuke.jpg"
+    />
+    <style>
+      :root {
+        --red: #a0212a;
+        --ink: #292c25;
+        --paper: #faf9f5;
+        --line: #dedfd6;
       }
-    ],
-    "knowsAbout": [
-      "Sveže voće",
-      "Veleprodaja voća",
-      "Jabuke Ajdared",
-      "Zlatni delišes",
-      "Crveni delišes",
-      "Greni smit",
-      "Gala",
-      "Jonaprinc",
-      "Kruška Kifer",
-      "Dunja"
-    ]
-  }
-  </script>
-
-  <style>
-    :root { --bg: #faf8f5; --text: #1c1917; --accent: #b91c1c; --green: #15803d; --card: #ffffff; }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    html { scroll-behavior: smooth; }
-    body { font-family: system-ui, -apple-system, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
-    header, section, footer { max-width: 1000px; margin: 0 auto; padding: 2rem 1.25rem; }
-    nav { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1rem; border-bottom: 1px solid #e7e5e4; padding-bottom: 1rem; }
-    .brand { font-weight: 800; font-size: 1.25rem; color: var(--accent); }
-    .nav-links a { margin-left: 1rem; text-decoration: none; color: var(--text); font-weight: 500; }
-    .hero { display: grid; gap: 2rem; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); align-items: center; padding-top: 3rem; }
-    h1 { font-size: 2.25rem; line-height: 1.2; margin: 0.5rem 0 1rem; }
-    .btn { display: inline-block; background: var(--accent); color: #fff; padding: 0.75rem 1.25rem; border-radius: 8px; text-decoration: none; font-weight: 600; margin-top: 1rem; }
-    .hero img { width: 100%; border-radius: 12px; object-fit: cover; max-height: 360px; background: #e7e5e4; }
-    h2 { font-size: 1.75rem; margin-bottom: 0.5rem; }
-    .grid { display: grid; gap: 1.25rem; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); margin-top: 1.5rem; }
-    .card { background: var(--card); padding: 1.5rem; border-radius: 12px; border: 1px solid #e7e5e4; }
-    .card h3 { margin-bottom: 0.5rem; }
-    .tag { display: inline-block; background: #fee2e2; color: var(--accent); font-size: 0.85rem; padding: 0.2rem 0.6rem; border-radius: 99px; margin: 0.2rem 0.2rem 0 0; }
-    form { display: grid; gap: 0.75rem; max-width: 500px; margin-top: 1rem; }
-    input, select, textarea, button { padding: 0.75rem; border: 1px solid #d6d3d1; border-radius: 8px; font: inherit; width: 100%; }
-    button { background: var(--green); color: #fff; border: none; font-weight: 600; cursor: pointer; }
-    footer { border-top: 1px solid #e7e5e4; text-align: center; font-size: 0.9rem; color: #57534e; }
-  </style>
-</head>
-<body>
-  <header>
-    <nav>
-      <div class="brand">DIKSI AGRO FRUIT</div>
-      <div class="nav-links">
-        <a href="#ponuda">Ponuda</a>
-        <a href="#onama">O nama</a>
-        <a href="#kontakt">064 142 0115</a>
+      * {
+        box-sizing: border-box;
+      }
+      html {
+        scroll-behavior: smooth;
+        scroll-padding-top: 90px;
+      }
+      body {
+        margin: 0;
+        background: var(--paper);
+        color: var(--ink);
+        font: 17px/1.6 Arial, sans-serif;
+      }
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+      a:focus-visible,
+      button:focus-visible,
+      input:focus-visible,
+      textarea:focus-visible,
+      select:focus-visible {
+        outline: 3px solid #d9a62b;
+        outline-offset: 4px;
+      }
+      header {
+        background: var(--paper);
+        position: sticky;
+        top: 0;
+        z-index: 2;
+        border-bottom: 1px solid var(--line);
+      }
+      .wrap {
+        max-width: 1200px;
+        margin: auto;
+        padding: 0 32px;
+      }
+      .nav {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        min-height: 90px;
+        gap: 24px;
+      }
+      .brand {
+        font-size: 25px;
+        font-weight: 800;
+        letter-spacing: -1px;
+      }
+      .brand span {
+        color: var(--red);
+      }
+      .brand small {
+        display: block;
+        font-size: 10px;
+        letter-spacing: 3px;
+        font-weight: 600;
+        margin-top: -6px;
+        color: #666;
+      }
+      nav {
+        display: flex;
+        gap: 30px;
+        font-size: 15px;
+      }
+      .button {
+        display: inline-flex;
+        justify-content: center;
+        align-items: center;
+        background: var(--red);
+        color: white;
+        padding: 14px 25px;
+        border: 1px solid var(--red);
+        font-weight: 600;
+        font-size: 15px;
+        border-radius: 3px;
+        cursor: pointer;
+      }
+      .button.light {
+        background: transparent;
+        color: var(--ink);
+        border-color: #b3b5a8;
+      }
+      .hero {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 55px;
+        align-items: center;
+        padding-top: 58px;
+        padding-bottom: 65px;
+      }
+      .eyebrow {
+        text-transform: uppercase;
+        color: var(--red);
+        letter-spacing: 2.5px;
+        font-size: 12px;
+        font-weight: bold;
+      }
+      .hero h1 {
+        font: normal clamp(45px, 5vw, 71px) / 1.08 Georgia, serif;
+        letter-spacing: -2px;
+        margin: 22px 0;
+      }
+      .hero h1 em {
+        color: var(--red);
+        font-weight: normal;
+      }
+      .hero p {
+        max-width: 450px;
+        color: #626558;
+      }
+      .actions {
+        display: flex;
+        gap: 12px;
+        flex-wrap: wrap;
+        margin-top: 30px;
+      }
+      .hero img {
+        width: 100%;
+        height: 520px;
+        object-fit: cover;
+        border-radius: 150px 5px 5px 5px;
+      }
+      .caption {
+        font-size: 12px;
+        color: #777;
+        margin: 7px 0 0;
+      }
+      .strip {
+        border-top: 1px solid var(--line);
+        border-bottom: 1px solid var(--line);
+        display: flex;
+        justify-content: space-between;
+        gap: 20px;
+        padding-top: 23px;
+        padding-bottom: 23px;
+        font-size: 14px;
+      }
+      .strip b {
+        color: var(--red);
+      }
+      section {
+        padding-top: 85px;
+        padding-bottom: 85px;
+      }
+      h2 {
+        font: normal 43px/1.15 Georgia, serif;
+        letter-spacing: -1px;
+        margin: 14px 0 22px;
+      }
+      .sectionhead {
+        display: flex;
+        justify-content: space-between;
+        align-items: end;
+        gap: 40px;
+      }
+      .sectionhead p {
+        max-width: 370px;
+        color: #626558;
+      }
+      .products {
+        margin-top: 36px;
+        display: grid;
+        grid-template-columns: 2fr 1fr 1fr;
+        border-top: 1px solid var(--line);
+        border-bottom: 1px solid var(--line);
+      }
+      .product {
+        padding: 32px 26px;
+        border-right: 1px solid var(--line);
+      }
+      .product:first-child {
+        padding-left: 0;
+      }
+      .product:last-child {
+        border: 0;
+      }
+      .fruit {
+        font-size: 40px;
+      }
+      .product h3 {
+        font: normal 30px Georgia, serif;
+        margin: 15px 0;
+      }
+      .product p {
+        font-size: 15px;
+        color: #626558;
+      }
+      .tags {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+      }
+      .tags span {
+        font-size: 14px;
+        border: 1px solid #d6d7cc;
+        padding: 5px 11px;
+        border-radius: 3px;
+      }
+      .note {
+        font-size: 14px;
+        color: #666;
+      }
+      .about {
+        background: #eef0e8;
+      }
+      .aboutgrid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 70px;
+      }
+      .about p {
+        color: #59604f;
+      }
+      .about aside {
+        border-left: 2px solid var(--red);
+        padding-left: 32px;
+        align-self: center;
+      }
+      .about aside p {
+        margin: 16px 0;
+      }
+      .contact {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 70px;
+      }
+      .details {
+        display: grid;
+        gap: 20px;
+        margin-top: 32px;
+      }
+      .details small {
+        display: block;
+        color: #707465;
+        font-size: 13px;
+      }
+      .details a {
+        font-size: 22px;
+        overflow-wrap: anywhere;
+      }
+      .form {
+        background: white;
+        padding: 30px;
+        border: 1px solid var(--line);
+        border-radius: 5px;
+      }
+      label {
+        display: block;
+        font-size: 14px;
+        font-weight: bold;
+        margin-bottom: 16px;
+      }
+      input,
+      select,
+      textarea {
+        font: 16px Arial;
+        width: 100%;
+        padding: 13px;
+        margin-top: 6px;
+        background: var(--paper);
+        border: 1px solid #cbcec1;
+        border-radius: 2px;
+        color: var(--ink);
+      }
+      textarea {
+        min-height: 110px;
+        resize: vertical;
+      }
+      .form h3 {
+        margin: 0 0 20px;
+        font: 26px Georgia, serif;
+      }
+      .form .button {
+        width: 100%;
+      }
+      .form .note {
+        font-size: 12px;
+        margin-bottom: 0;
+      }
+      footer {
+        background: #292e26;
+        color: #e8ebdf;
+        padding: 35px 0;
+      }
+      .foot {
+        display: flex;
+        justify-content: space-between;
+        gap: 20px;
+        font-size: 13px;
+      }
+      .foot strong {
+        font-size: 18px;
+      }
+      .mobilecall {
+        display: none;
+      }
+      @media (max-width: 800px) {
+        .wrap {
+          padding-left: 22px;
+          padding-right: 22px;
+        }
+        .nav {
+          min-height: 76px;
+        }
+        .nav > .button {
+          display: none;
+        }
+        nav {
+          gap: 16px;
+          font-size: 14px;
+        }
+        .brand {
+          font-size: 20px;
+        }
+        .brand small {
+          font-size: 8px;
+        }
+        .hero {
+          grid-template-columns: 1fr;
+          gap: 30px;
+          padding-top: 35px;
+        }
+        .hero h1 {
+          font-size: 49px;
+        }
+        .hero img {
+          height: 330px;
+          border-radius: 85px 4px 4px 4px;
+        }
+        .strip {
+          flex-wrap: wrap;
+          gap: 12px;
+          font-size: 13px;
+        }
+        .sectionhead {
+          display: block;
+        }
+        .products {
+          grid-template-columns: 1fr;
+        }
+        .product,
+        .product:first-child {
+          padding: 25px 0;
+          border-right: 0;
+          border-bottom: 1px solid var(--line);
+        }
+        .aboutgrid,
+        .contact {
+          grid-template-columns: 1fr;
+          gap: 30px;
+        }
+        section {
+          padding-top: 55px;
+          padding-bottom: 55px;
+        }
+        h2 {
+          font-size: 35px;
+        }
+        .foot {
+          flex-direction: column;
+          padding-bottom: 50px;
+        }
+        .mobilecall {
+          display: block;
+          position: fixed;
+          bottom: 12px;
+          right: 15px;
+          z-index: 4;
+          box-shadow: 0 3px 20px #0003;
+        }
+        .form {
+          padding: 22px;
+        }
+      }
+      @media (max-width: 500px) {
+        .nav {
+          flex-wrap: wrap;
+          justify-content: center;
+          gap: 8px;
+          padding-top: 12px;
+          padding-bottom: 12px;
+        }
+        nav {
+          width: 100%;
+          justify-content: center;
+          gap: 28px;
+        }
+        .hero h1 {
+          font-size: 44px;
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        html {
+          scroll-behavior: auto;
+        }
+      }
+    </style>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "LocalBusiness",
+        "name": "Diksi Agro Fruit",
+        "description": "Proizvodnja, prodaja i veleprodaja voća",
+        "telephone": "+381641420115",
+        "email": "Diksiagrofruit@gmail.com",
+        "url": "https://diksi-agro-fruit.rs",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Vrbovac, Smederevo",
+          "addressCountry": "RS"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <header>
+      <div class="wrap nav">
+        <a class="brand" href="#pocetna" aria-label="Diksi Agro Fruit početna"
+          >DIKSI <span>AGRO FRUIT</span
+          ><small>SA NAŠIH PLANTAŽA DO VAS</small></a
+        >
+        <nav aria-label="Glavni meni">
+          <a href="#ponuda">Ponuda</a><a href="#o-nama">O nama</a
+          ><a href="#kontakt">Kontakt</a>
+        </nav>
+        <a class="button" href="tel:+381641420115">064 142 0115</a>
       </div>
-    </nav>
-    <div class="hero">
-      <div>
-        <small>Vrbovac · Smederevo</small>
-        <h1>Sveže voće sa naših zasada — Smederevo</h1>
-        <p>Proizvodnja i veleprodaja svežih jabuka, krušaka i dunja za trgovine i otkupljivače.</p>
-        <a class="btn" href="tel:+381641420115">Pozovite: 064 142 0115</a>
-      </div>
-      <img src="assets/jabuke.jpg" alt="Sveže voće i jabuke iz Vrbovca kod Smedereva">
-    </div>
-  </header>
-
-  <section id="ponuda">
-    <h2>Sveže domaće voće — Smederevo i okolina</h2>
-    <div class="grid">
-      <div class="card">
-        <h3>🍎 Jabuke</h3>
-        <p>Više sorti za svežu prodaju i preradu:</p>
+    </header>
+    <main id="pocetna">
+      <div class="wrap hero">
         <div>
-          <span class="tag">Ajdared</span>
-          <span class="tag">Zlatni delišes</span>
-          <span class="tag">Crveni delišes</span>
-          <span class="tag">Greni smit</span>
-          <span class="tag">Gala</span>
-          <span class="tag">Jonaprinc</span>
+          <div class="eyebrow">Vrbovac · Smederevo</div>
+          <h1>Sveže voće sa naših plantaža.<br /><em>Smederevo.</em></h1>
+          <p>
+            Proizvodnja, prodaja i veleprodaja voća. Diksi Agro Fruit — vaš
+            kontakt za jabuke, kruške i dunje iz Vrbovca kod Smedereva.
+          </p>
+          <div class="actions">
+            <a class="button" href="#ponuda">Pogledajte ponudu</a
+            ><a class="button light" href="tel:+381641420115">Pozovite nas</a>
+          </div>
+        </div>
+        <div>
+          <img
+            src="assets/jabuke.jpg"
+            alt="Sveže voće i crvene jabuke — Vrbovac, Smederevo"
+            width="700"
+            height="850"
+          />
+          <p class="caption">Voće u fokusu. Fotografija je ilustrativna.</p>
         </div>
       </div>
-      <div class="card">
-        <h3>🍐 Kruške</h3>
-        <p>Sorta Kifer dostupna na veliko po dogovoru.</p>
+      <div class="wrap strip">
+        <span><b>Proizvodnja i prodaja</b> voća</span
+        ><span><b>Ponuda za veleprodaje</b> i trgovine</span
+        ><span><b>Direktan kontakt</b> za dogovor</span>
       </div>
-      <div class="card">
-        <h3>🌿 Dunje</h3>
-        <p>Domaća dunja u sezoni, pakovanje i količine na upit.</p>
+      <section class="wrap" id="ponuda">
+        <div class="sectionhead">
+          <div>
+            <div class="eyebrow">Naša ponuda</div>
+            <h2>Voće za vaše kupce.</h2>
+          </div>
+          <p>
+            Pogledajte naš asortiman. Za aktuelne količine, cene, kalibar i
+            pakovanje javite nam se direktno.
+          </p>
+        </div>
+        <div class="products">
+          <article class="product">
+            <div class="fruit" aria-hidden="true">🍎</div>
+            <h3>Jabuke</h3>
+            <p>Više sorti za različite potrebe vaših kupaca.</p>
+            <div class="tags">
+              <span>Ajdared</span><span>Zlatni delišes</span
+              ><span>Crveni delišes</span><span>Greni smit</span
+              ><span>Gala</span><span>Jonaprinc</span>
+            </div>
+          </article>
+          <article class="product">
+            <div class="fruit" aria-hidden="true">🍐</div>
+            <h3>Kruške</h3>
+            <p>
+              Kruška Kifer.<br />Kontaktirajte nas za trenutnu ponudu i
+              raspoložive količine.
+            </p>
+          </article>
+          <article class="product">
+            <div class="fruit" aria-hidden="true">🌿</div>
+            <h3>Dunje</h3>
+            <p>
+              Dunja u našoj ponudi.<br />Detalji o dostupnosti i pakovanju na
+              upit.
+            </p>
+          </article>
+        </div>
+        <p class="note">
+          Dostupnost zavisi od sezone i zaliha. Cene i uslove prodaje
+          potvrđujemo prilikom dogovora.
+        </p>
+      </section>
+      <section class="about" id="o-nama">
+        <div class="wrap aboutgrid">
+          <div>
+            <div class="eyebrow">Diksi Agro Fruit</div>
+            <h2>Iz Vrbovca,<br />sa pažnjom prema voću.</h2>
+            <p>
+              Bavimo se proizvodnjom i trgovinom voćem u Vrbovcu kod Smedereva.
+              Naš sajt je mesto na kojem možete da upoznate ponudu i lako
+              stupite u kontakt sa nama.
+            </p>
+          </div>
+          <aside>
+            <p>
+              <strong>Za veleprodaje i trgovine</strong><br />Pošaljite sortu i
+              potrebnu količinu da bismo pripremili ponudu.
+            </p>
+            <p>
+              <strong>Dogovor prema vašim potrebama</strong><br />Kalibar,
+              pakovanje i način preuzimanja usaglašavamo pri kontaktu.
+            </p>
+            <a
+              href="#kontakt"
+              style="color: var(--red); text-decoration: underline"
+              >Zatražite aktuelnu ponudu</a
+            >
+          </aside>
+        </div>
+      </section>
+      <section class="wrap contact" id="kontakt">
+        <div>
+          <div class="eyebrow">Hajde da se dogovorimo</div>
+          <h2>Tražite voće?<br />Javite nam se.</h2>
+          <p>
+            Za cenu, raspoložive količine i uslove saradnje pozovite nas ili
+            pošaljite upit.
+          </p>
+          <div class="details">
+            <div>
+              <small>Telefon</small><a href="tel:+381641420115">064 142 0115</a>
+            </div>
+            <div>
+              <small>Mejl</small
+              ><a href="mailto:Diksiagrofruit@gmail.com"
+                >Diksiagrofruit@gmail.com</a
+              >
+            </div>
+            <div>
+              <small>Lokacija</small><span>Vrbovac, Smederevo, Srbija</span
+              ><br /><a
+                style="font-size: 14px; text-decoration: underline"
+                href="https://www.google.com/maps/search/?api=1&query=Vrbovac%2C%20Smederevo%2C%20Srbija"
+                target="_blank"
+                rel="noopener"
+                >Pogledajte Vrbovac na mapi</a
+              >
+            </div>
+          </div>
+        </div>
+        <form class="form" id="upit">
+          <h3>Zatražite ponudu</h3>
+          <label
+            >Vaše ime ili naziv firme<input
+              name="ime"
+              autocomplete="organization"
+              required
+              placeholder="Unesite ime ili firmu" /></label
+          ><label
+            >Koje voće vas zanima?<select name="voce">
+              <option>Jabuke</option>
+              <option>Kruške</option>
+              <option>Dunje</option>
+              <option>Više vrsta voća</option>
+            </select></label
+          ><label
+            >Poruka<textarea
+              name="poruka"
+              required
+              placeholder="Navedite sortu, količinu i mesto preuzimanja ili isporuke."
+            ></textarea></label
+          ><button class="button" type="submit">
+            Pripremite mejl sa upitom
+          </button>
+          <p class="note">
+            Otvoriće se vaša aplikacija za mejl. Upit šaljete iz nje. Ako se
+            aplikacija ne otvori, pozovite nas ili pišite na navedenu adresu.
+          </p>
+        </form>
+      </section>
+    </main>
+    <footer>
+      <div class="wrap foot">
+        <div>
+          <strong>Diksi Agro Fruit</strong><br />Proizvodnja · Prodaja ·
+          Veleprodaja voća
+        </div>
+        <div>Vrbovac, Smederevo<br />© 2026 Diksi Agro Fruit</div>
       </div>
-    </div>
-  </section>
-
-  <section id="onama">
-    <h2>O nama</h2>
-    <p>Gazdinstvo iz Vrbovca kod Smedereva posvećeno uzgoju kvalitetnog svežeg voća. Kalibar, ambalažu i prevoz usklađujemo prema potrebama kupaca.</p>
-  </section>
-
-  <section id="kontakt">
-    <h2>Kontakt i upit</h2>
-    <p><strong>Telefon:</strong> <a href="tel:+381641420115">064 142 0115</a> · <strong>Mejl:</strong> Diksiagrofruit@gmail.com</p>
-    <form onsubmit="posaljiUpit(event)">
-      <input type="text" id="ime" placeholder="Vaše ime ili firma" required>
-      <select id="voce">
-        <option value="Jabuke">Jabuke</option>
-        <option value="Kruške">Kruške</option>
-        <option value="Dunje">Dunje</option>
-        <option value="Više vrsta">Više vrsta voća</option>
-      </select>
-      <textarea id="poruka" rows="3" placeholder="Potrebna količina, sorta i pakovanje..."></textarea>
-      <button type="submit">Pošalji upit mejlom</button>
-    </form>
-  </section>
-
-  <footer>
-    <p>Diksi Agro Fruit · Vrbovac, Smederevo · © 2026</p>
-  </footer>
-
-  <script>
-    function posaljiUpit(e) {
-      e.preventDefault();
-      const ime = document.getElementById('ime').value;
-      const voce = document.getElementById('voce').value;
-      const poruka = document.getElementById('poruka').value;
-      window.location.href = `mailto:Diksiagrofruit@https://gmail.com za ${voce} - ${ime}&body=${encodeURIComponent(poruka)}`;
-    }
-  </script>
-</body>
+    </footer>
+    <a class="button mobilecall" href="tel:+381641420115">Pozovite nas</a>
+    <script>
+        document.querySelector('#upit').addEventListener('submit', function(e) {
+          e.preventDefault();
+          const d = new FormData(this);
+          const subject = 'Upit za ponudu — ' + d.get('voce');
+          const body = 'Ime / firma: ' + d.get('ime') + '\nVoće: ' + d.get('voce') + '\n\n' + d.get('poruka');
+          const adresa = ['Diksiagrofruit', 'gmail.com'].join('@');
+          location.href = `mailto:${adresa}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+        });
+      </script>      
+  </body>
 </html>
